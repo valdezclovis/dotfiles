@@ -49,7 +49,7 @@ if ! command -v yay >/dev/null 2>&1; then
   rm -rf "$TMP_BUILD"
 fi
 
-yay -S --needed --noconfirm python-pywalfox maplemono-nf mocktail
+yay -S --needed --noconfirm python-pywalfox maplemono-nf
 
 mkdir -p "$HOME/.config" "$HOME/.local" "$HOME/Pictures"
 
