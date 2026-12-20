@@ -13,5 +13,3 @@ Built around Lua-configured tiling, TUI workflows, and live [`matugen`](https://
 
 <br />
 
----
-
