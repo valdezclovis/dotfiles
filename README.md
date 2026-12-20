@@ -19,9 +19,3 @@ Built around Lua-configured tiling, TUI workflows, and live [`matugen`](https://
 
 A self-contained system snapshot and bootstrap script for provisioning a fresh Arch Linux installation. Clones core packages, AUR dependencies, dotfiles, scripts, and wallpapers into place in a single pass.
 
-#### Installation
-
-```bash
-git clone https://github.com/louislydon/dotfiles.git
-cd dotfiles
-./install.sh
