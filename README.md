@@ -4,7 +4,7 @@
 
 ☘️
 
-### `dotfiles`
+### dotfiles
 
 Arch Linux and Hyprland based dotfiles designed to be minimal!
 
